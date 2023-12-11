@@ -16,5 +16,6 @@ Some ideas
    * Lag: when constructing lags we shift a column (probably into the future). This means some of our training data is going to end up in our testing data. The workaround for this is not to include shifting from training to test data. 
 
 
+4. LSTM-Transformation 
 
 
